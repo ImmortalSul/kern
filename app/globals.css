@@ -45,6 +45,16 @@ body {
   color: transparent;
 }
 
+.text-outline-none {
+  -webkit-text-stroke: 0;
+  color: inherit;
+}
+
+.hover\:text-outline-none:hover {
+  -webkit-text-stroke: 0;
+  color: inherit;
+}
+
 .chromatic-text {
   text-shadow: 3px 0px 0px #ff00cc, -3px 0px 0px #0033ff;
 }
